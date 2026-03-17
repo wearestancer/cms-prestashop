@@ -133,7 +133,7 @@ class StancerApiCustomer extends ObjectModel
         $obj->hydrate((array) Db::getInstance()->getRow($sql));
 
         // Prevent from using 29 "\0" as an ID
-        if (!trim($obj->customer_id)) {
+        if (!$obj->customer_id || !trim($obj->customer_id)) {
             $obj->customer_id = null;
         }
 
