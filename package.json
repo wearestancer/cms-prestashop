@@ -13,6 +13,7 @@
     "lint": "stylelint 'views/**/*.scss'",
     "populate": "env node ./scripts/populate.js",
     "local-translate": "env node ./scripts/translate.js",
+    "tag:marketplace": "env node ./scripts/from_marketplace.js",
     "version": "env node ./scripts/version.js"
   },
   "devDependencies": {
