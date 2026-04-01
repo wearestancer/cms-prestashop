@@ -109,8 +109,7 @@ class StancerApi
     public function markPaymentAsCaptured(Stancer\Payment $apiPayment)
     {
         if (!$apiPayment->status || $apiPayment->status === Stancer\Payment\Status::AUTHORIZED) {
-            $apiPayment->setStatus(Stancer\Payment\Status::CAPTURE);
-            $this->sendToApi($apiPayment);
+            $apiPayment->capture();
         }
     }
 

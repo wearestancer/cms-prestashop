@@ -250,7 +250,7 @@ class StancerValidationModuleFrontController extends ModuleFrontController
                 $status = $apiPayment->getStatus();
                 // no break
             case Stancer\Payment\Status::TO_CAPTURE:
-            case Stancer\Payment\Status::CAPTURE:
+            case Stancer\Payment\Status::CAPTURED:
                 // @todo : remove check of property when property deleted will be added
                 // @phpstan-ignore-next-line we know that deleted doesn't yet exist.
                 $deleted = property_exists($apiCard, 'deleted') && $apiCard->deleted;
