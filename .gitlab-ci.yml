@@ -35,7 +35,7 @@ variables:
     - pnpm install
 
 
-Create_archive:
+Create archive:
   extends:
     - .base-prestashop
 
@@ -49,13 +49,13 @@ Create_archive:
     paths:
       - "*.zip"
 
-Create_Marketplace_archive:
+Create Marketplace archive:
   extends:
     - .base-prestashop
 
   script:
     - pnpm run tag:marketplace
-    - !reference [Create_archive, script]
+    - !reference [Create archive, script]
 
   artifacts:
     paths:
