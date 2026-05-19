@@ -23,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Problem with failed payment handling (CMS-387)
+- Better use of STANCER_FROM_MARKETPLACE tag (CMS-488)
 
 
 ### Fixed
