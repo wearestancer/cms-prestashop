@@ -7,7 +7,7 @@ parameters:
 			path: classes/StancerApiCustomer.php
 
 		-
-			rawMessage: Access to property $language_code on an unknown class InstallLanguage.
+			rawMessage: Access to property $iso_code on an unknown class InstallLanguage.
 			identifier: class.notFound
 			count: 1
 			path: controllers/front/payment.php
