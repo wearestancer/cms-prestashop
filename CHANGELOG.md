@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased]
 
+###
+- Changed Maximum prestashop version compatibility
+
 ### Fixed
  - Customer disapeared on payment capture (CMS-503)
 
