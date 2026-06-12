@@ -85,7 +85,7 @@ class Stancer extends PaymentModule
         $this->version = '2.0.3';
         $this->author = 'Stancer';
         $this->need_instance = 1;
-        $this->ps_versions_compliancy = ['min' => '8.0', 'max' => '9.0.999'];
+        $this->ps_versions_compliancy = ['min' => '8.0', 'max' => '9.1.999'];
         $this->module_key = '405faa09756f808b77ad16948b321351';
         $this->bootstrap = true;
         $this->context = $context;

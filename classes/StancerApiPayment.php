@@ -199,6 +199,7 @@ class StancerApiPayment extends ObjectModel
         $query->where('`id_cart` = ' . (int) $cart->id);
         $query->where('`currency` = "' . pSQL($currency->iso_code) . '"');
         $query->where('`status` = "pending"');
+        $query->orderBy('created DESC');
 
         $row = Db::getInstance()->getRow($query);
         if (!$row) {
