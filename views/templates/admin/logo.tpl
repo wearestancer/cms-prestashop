@@ -23,18 +23,18 @@
     {foreach $choices as $choice}
       <input
         class="stancer-logo__input"
-        id="stancer-logo-{$choice}"
+        id="stancer-logo-{$choice|escape:'htmlall':'UTF-8'}"
         type="radio"
         name="STANCER_CTA_LOGO"
-        value="{$choice}"
+        value="{$choice|escape:'htmlall':'UTF-8'}"
         {if $STANCER_CTA_LOGO_VALUE == $choice}
           checked
         {/if}
       />
-      <label class="stancer-logo__item stancer-logo__item--{$choice}" for="stancer-logo-{$choice}">
+      <label class="stancer-logo__item stancer-logo__item--{$choice|escape:'htmlall':'UTF-8'}" for="stancer-logo-{$choice|escape:'htmlall':'UTF-8'}">
         {if $choice != 'none'}
           <img
-            class="stancer-logo__preview stancer-logo__preview--{$choice}"
+            class="stancer-logo__preview stancer-logo__preview--{$choice|escape:'htmlall':'UTF-8'}"
             src="{$stancer_module_img|cat:'/logo.svg#'|cat:$choice|escape:'htmlall':'UTF-8'}"
           />
         {/if}
