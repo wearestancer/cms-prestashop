@@ -59,8 +59,7 @@ class PaymentState
     {
         $oldStatus = $stancerPayment->status;
         try {
-            $stancerPayment->set_status(\Stancer\Payment\Status::CAPTURE);
-            $stancerPayment->send();
+            $stancerPayment->capture();
         } catch (\Exception $e) {
             return $this->addFlash('error', $e->getMessage());
         }

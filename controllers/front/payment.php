@@ -87,11 +87,10 @@ class StancerPaymentModuleFrontController extends ModuleFrontController
                 )
             );
         }
-
         // Redirect always terminate. No return needed.
         $this->redirect(
             $apiPayment->getPaymentPageUrl([
-                'lang' => $context->language->language_code,
+                'lang' => $context->language->iso_code,
             ], true),
         );
     }
