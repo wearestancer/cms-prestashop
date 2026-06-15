@@ -14,7 +14,7 @@
     <p>
       {l s='This can be done in general preferences available in the left menu or by following this' mod='stancer'}
       <a
-        href="{Context::getContext()->link->getAdminLink('AdminPreferences')}"
+        href="{Context::getContext()->link->getAdminLink('AdminPreferences')|escape:'javascript':'UTF-8'}"
         title="{l s='Open preferences to activate SSL' mod='stancer'}"
       >{l s='link' mod='stancer'}</a>.
     </p>
