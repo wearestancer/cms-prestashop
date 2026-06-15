@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [unreleased]
+## [2.0.4] - 2026-06-12
 
 ### Changed
 - Changed Maximum prestashop version compatibility (CMS-518)
@@ -29,10 +29,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Problem with failed payment handling (CMS-387)
-- Better use of STANCER_FROM_MARKETPLACE tag (CMS-488)
-
-
-### Fixed
 - Better handling of unfound Customer (CMS-297)
 
 
