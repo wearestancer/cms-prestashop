@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
  - Customer disapeared on payment capture (CMS-503)
  - Get only the last payment for an order (CMS-519)
+ - Better use of STANCER_FROM_MARKETPLACE tag (CMS-488)
+ - Use two letter iso 639-1 code for language code in our payment page (CMS-136)
 
 
 ## [2.0.3] - 2026-03-18
@@ -24,8 +26,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Change the settings key order to suit the order in Stancer manage (CMS-487)
 - Better devcontainer following new version of stancer SDK
 - Remove the possibility to not use 3ds for security and stability reason (CMS-257)
-- Use two letter iso 639-1 code for language code in our payment page (CMS-136)
-
 
 ### Fixed
 - Problem with failed payment handling (CMS-387)
