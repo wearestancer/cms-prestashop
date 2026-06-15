@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
  - Get only the last payment for an order (CMS-519)
  - Better use of STANCER_FROM_MARKETPLACE tag (CMS-488)
  - Use two letter iso 639-1 code for language code in our payment page (CMS-136)
-
+ - Escape unescaped smarty variable (CMS-522)
 
 ## [2.0.3] - 2026-03-18
 
